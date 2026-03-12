@@ -1,0 +1,39 @@
+table { border: 2px solid #ff8a00;
+text-align-last: center;}
+tr{ 
+    border: 1px solid #ff4600;
+}
+th { 
+    border: 1px solid rgb(57, 42, 0);
+}
+td { 
+    border: solid #ce6902; text-align: center: }
+
+caption {text-align-last: center;margin: auto;
+font-size: 25px;}
+img { 
+    text-align-last: center; 
+    display: block; 
+    margin: auto;
+    border:30px solid;}
+h1 { border: 30px solid;
+    padding: 10px;
+    background-color: #b15f00;
+text-align-last: center;
+font-size: 50px}
+p { text-align-last: center;
+    font-size: medium;
+    background-color: #cc6e00;
+    padding: 25px}
+li{ list-style-type: square;}
+ body {      background-color: rgb(115, 42, 3); 
+            }
+table { text-align-last: center;}
+#page2 { background-color: aquamarine;
+}
+caption2 {text-align-last: center;
+font-size: 25px;}
+table { text-align-last: center;margin: auto; 
+ }
+li { text-align-last: left;margin: auto}
+ol { text-align-last: left;margin: auto}
